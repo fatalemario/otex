@@ -24,6 +24,8 @@ Otex se met à jour tout seul.
 
 ## Ce qu'il sait faire
 
+- T'écouter sur ton PC, gratuitement et sans quota. Sans « Otex » dans la phrase, il ne fait rien, et il ignore les voix de Discord dans tes haut-parleurs.
+- Prendre la personnalité que tu lui écris.
 - Comprendre les noms de tes applications et projets, même mal entendus.
 - Jouer tes titres likés ou une playlist sur Spotify.
 - Travailler dans une fenêtre en arrière-plan, sans prendre ta souris.
