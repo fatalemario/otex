@@ -8,6 +8,8 @@ Un majordome IA pour Windows : tu lui parles (« Otex, ouvre Discord ») ou tu l
 2. Double-clique dessus. Si Windows affiche « Windows a protégé votre ordinateur » : *Informations complémentaires*, puis *Exécuter quand même* (le programme n'a pas de signature numérique payante).
 3. Dans « Cerveau IA », clique sur « Obtenir ma clé », copie la clé gratuite et reviens : Otex se connecte tout seul.
 
+Otex propose ensuite de s'installer comme une application (menu Démarrer, Bureau, désinstallation normale).
+
 ## Utiliser
 
 | Geste | Effet |
@@ -19,3 +21,5 @@ Un majordome IA pour Windows : tu lui parles (« Otex, ouvre Discord ») ou tu l
 | Ctrl+Alt+X | Tout arrêter |
 
 Otex se met à jour tout seul.
+
+[Politique de confidentialité](CONFIDENTIALITE.md)
