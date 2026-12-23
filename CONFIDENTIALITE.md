@@ -14,7 +14,7 @@ Pour prévenir qu'une tâche est finie, Otex compare sur place de petites images
 
 Seulement ce qui est nécessaire à ta demande, vers les services que tu as choisis, avec ta propre clé :
 
-- **Fournisseur d'IA** (Groq, Google, NVIDIA, OpenAI ou xAI) : ta demande, la conversation récente, ce qu'Otex a retenu de toi (visible et effaçable dans la page « Mémoire »), le nom des applications ouvertes, les noms de dossiers, raccourcis ou fichiers qui correspondent à ta demande, le résultat de ses actions, et une capture de l'écran quand il doit le regarder.
+- **Fournisseur d'IA** (Groq, Google, NVIDIA, OpenAI ou xAI) : ta demande, la conversation récente, ce qu'Otex a retenu de toi (visible et effaçable dans la page « Mémoire »), le nom des applications ouvertes, les noms de dossiers, raccourcis ou fichiers qui correspondent à ta demande, le résultat de ses actions, et, quand il agit dans une application ou regarde l'écran, le texte affiché ou une capture.
 - **Reconnaissance vocale en ligne** : les phrases adressées à Otex, ou dictées après un raccourci ou en réponse à une de ses questions, avec des noms d'applications connues pour mieux les reconnaître. Avec « Écoute sur le PC », elles ne sont envoyées que si ton PC les a mal entendues. Sans « Écoute sur le PC » ni reconnaissance vocale de Windows, chaque phrase captée est envoyée pour y chercher son nom.
 - **Voix en ligne** (voix naturelles de Microsoft ou d'OpenAI) : le texte à lire. La voix « Windows » reste sur ton PC.
 - **Recherche web et téléchargements** : ta recherche ou l'adresse demandée.
