@@ -1,0 +1,21 @@
+# Otex
+
+Un majordome IA pour Windows : tu lui parles (« Otex, ouvre Discord ») ou tu lui écris, et il agit sur ton PC.
+
+## Installer
+
+1. Télécharge **[Otex.exe](https://github.com/fatalemario/otex/releases/latest/download/Otex.exe)**.
+2. Double-clique dessus. Si Windows affiche « Windows a protégé votre ordinateur » : *Informations complémentaires*, puis *Exécuter quand même* (le programme n'a pas de signature numérique payante).
+3. Dans « Cerveau IA », clique sur « Obtenir ma clé », copie la clé gratuite et reviens : Otex se connecte tout seul.
+
+## Utiliser
+
+| Geste | Effet |
+| --- | --- |
+| Ctrl+D | Ouvrir ou fermer Otex |
+| « Otex, … » | Il écoute et agit |
+| Ctrl+Alt+O | Il écoute tout de suite |
+| Ctrl+Alt+Espace | Lui écrire |
+| Ctrl+Alt+X | Tout arrêter |
+
+Otex se met à jour tout seul.
