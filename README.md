@@ -22,4 +22,13 @@ Otex propose ensuite de s'installer comme une application (menu Démarrer, Burea
 
 Otex se met à jour tout seul.
 
+## Ce qu'il sait faire
+
+- Comprendre les noms de tes applications et projets, même mal entendus.
+- Jouer tes titres likés ou une playlist sur Spotify.
+- Travailler dans une fenêtre en arrière-plan, sans prendre ta souris.
+- Te prévenir quand un téléchargement ou une tâche est terminé.
+
+Site : https://fatalemario.github.io/otex/ · [Licence](https://fatalemario.github.io/otex/licence.html)
+
 [Politique de confidentialité](CONFIDENTIALITE.md)
