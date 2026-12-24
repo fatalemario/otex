@@ -28,6 +28,7 @@ Otex se met à jour tout seul.
 - Prendre la personnalité que tu lui écris.
 - Comprendre les noms de tes applications et projets, même mal entendus.
 - Jouer tes titres likés ou une playlist sur Spotify.
+- Monter un edit pour YouTube Shorts à partir d'une vidéo : temps forts, ralentis, effets et musique calés sur le rythme.
 - Travailler dans une fenêtre en arrière-plan, sans prendre ta souris.
 - Te prévenir quand un téléchargement ou une tâche est terminé.
 
